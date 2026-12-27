@@ -51,15 +51,15 @@ a{color:inherit;text-decoration:none}
 .nav a{padding:6px 0;border-bottom:1px solid transparent}
 .nav a:hover{border-color:var(--ink)}
 .hero{
-  min-height:calc(100vh - 76px);display:grid;align-items:center;
+  min-height:calc(100vh - 116px);display:grid;align-items:center;
   border-bottom:1px solid var(--line);position:relative
 }
 .hero-grid{display:grid;grid-template-columns:1.25fr .75fr;gap:56px;align-items:center;padding:80px 0}
 .kicker{font-size:11px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:var(--muted);margin-bottom:24px}
 h1{
-  margin:0;font-size:clamp(64px,10vw,150px);line-height:.88;letter-spacing:-.07em;font-weight:900
+  margin:0;font-size:clamp(46px,7.6vw,112px);line-height:1.06;letter-spacing:-.04em;font-weight:900
 }
-h1 .accent{display:inline-block;background:var(--lime);padding:0 .08em .06em;border-radius:.08em}
+h1 .accent{display:inline-block;background:var(--lime);padding:0 .08em .06em;border-radius:.08em;margin-top:.08em}
 .hero-copy{max-width:720px;margin-top:32px;font-size:16px;color:#303632}
 .actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
 .btn{
@@ -88,7 +88,7 @@ h1 .accent{display:inline-block;background:var(--lime);padding:0 .08em .06em;bor
 .section-head{display:grid;grid-template-columns:180px 1fr;gap:24px;margin-bottom:64px}
 .sec-no{font-size:11px;font-weight:800;letter-spacing:.16em;color:var(--muted)}
 .dark .sec-no{color:#89908c}
-.section h2{margin:0;font-size:clamp(42px,7vw,88px);line-height:.98;letter-spacing:-.055em}
+.section h2{margin:0;font-size:clamp(42px,7vw,88px);line-height:1.12;letter-spacing:-.055em}
 .lead{max-width:760px;font-size:18px;color:#4f5953}
 .dark .lead{color:#bdc4c0}
 .stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
@@ -178,7 +178,7 @@ section[id]{scroll-margin-top:96px}
 @media(max-width:800px){.guide-strength{grid-template-columns:1fr;gap:8px;padding:18px}.about-stats{grid-template-columns:1fr}}
 .foot.dark{background:var(--black);color:var(--white)}
 @media(max-width:1050px){.guide-steps{grid-template-columns:repeat(2,minmax(0,1fr))}.guide-step{min-height:205px}.nav{gap:12px}}
-@media(max-width:800px){section[id]{scroll-margin-top:88px}.guide-example{grid-template-columns:1fr}.guide-example .btn{justify-self:start}.about-stats{margin-top:32px}.about-stats .stat{padding:22px 0}.guide-step{padding:20px}.feature-card{padding:22px;min-height:200px}.feature-card h3{font-size:21px}.hero-grid>div{min-width:0}.hero h1{font-size:clamp(48px,10vw,80px)}.foot-big{overflow-wrap:anywhere}}
+@media(max-width:800px){section[id]{scroll-margin-top:88px}.guide-example{grid-template-columns:1fr}.guide-example .btn{justify-self:start}.about-stats{margin-top:32px}.about-stats .stat{padding:22px 0}.guide-step{padding:20px}.feature-card{padding:22px;min-height:200px}.feature-card h3{font-size:21px}.hero-grid>div{min-width:0}.hero h1{font-size:clamp(38px,10vw,76px)}.foot-big{overflow-wrap:anywhere}}
 @media(max-width:480px){.wrap{width:calc(100% - 32px)}.guide-steps,.feature-grid{grid-template-columns:1fr}.guide-step{min-height:0}.step-label{margin-bottom:16px}.guide-repeat{padding:14px 16px}.feature-card{min-height:0}.feature-card h3{margin-top:16px}.qual{grid-template-columns:24px minmax(0,1fr) 36px;gap:10px;padding:20px 0}.qname{font-size:clamp(18px,5.5vw,24px)}.arrow{width:36px;height:36px}.qname .chip{vertical-align:middle}.trow{grid-template-columns:66px minmax(0,1fr);gap:12px}.hero .actions{gap:8px}.hero .actions .btn{padding:12px 14px}.header-inner{height:68px}.section{padding:64px 0}.section-head{margin-bottom:32px}.section h2{font-size:clamp(34px,9vw,42px)}.lead{font-size:16px}.guide-example .btn{max-width:100%}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn,.qual{transition:none}.btn:hover{transform:none}.qual:hover{padding-left:0}}
 
@@ -199,6 +199,37 @@ section[id]{scroll-margin-top:96px}
 @media(max-width:800px){.policy-section{padding:64px 0}.policy-grid{grid-template-columns:1fr}.foot-meta{align-items:flex-start;margin-top:24px}}
 @media(max-width:480px){.policy-section{padding:48px 0}.policy-section .section-head{margin-bottom:22px}.policy-item{padding:18px 0}}
 
+
+/* PDF教材の案内 */
+.pdf-banner{padding:26px 0 30px;border-bottom:1px solid var(--line);background:var(--mint)}
+.pdf-banner-head{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap}
+.pdf-banner .kicker{margin:0;color:var(--ink)}
+.pdf-banner h2{font-size:clamp(23px,3vw,32px);line-height:1.35;letter-spacing:-.04em;margin:0}
+.pdf-banner p{margin:8px 0 16px;font-size:14px}
+.pdf-links{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:10px}
+.pdf-link{display:flex;flex-direction:column;gap:5px;padding:14px 16px;background:var(--bg);border:1px solid var(--ink);border-radius:12px;transition:transform .2s,background .2s}
+.pdf-link:hover{background:var(--lime);transform:translateY(-2px)}
+.pdf-link:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+.pdf-link small{font-size:11px;font-weight:700;color:var(--muted)}
+.pdf-link strong{font-size:15px;line-height:1.5}
+.pdf-link span{font-size:12px;font-weight:700;margin-top:auto}
+@media(max-width:800px){.pdf-links{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:480px){.pdf-banner{padding:20px 0}.pdf-link{padding:12px}.pdf-link strong{font-size:14px}}
+
+/* Compact PDF notice and mobile navigation */
+.pdf-notice{background:var(--mint);border-bottom:1px solid var(--line)}
+.pdf-notice a{display:flex;align-items:center;justify-content:center;gap:10px;min-height:40px;padding:6px 0;font-size:13px;font-weight:700;text-align:center}
+.pdf-notice a:hover{text-decoration:underline;text-underline-offset:3px}
+.mobile-nav{display:none;position:relative;flex-shrink:0}
+.mobile-nav summary{cursor:pointer;list-style:none;border:1px solid var(--ink);border-radius:8px;padding:8px 10px;font-size:12px;font-weight:700;white-space:nowrap}
+.mobile-nav summary::-webkit-details-marker{display:none}
+.mobile-nav nav{position:absolute;right:0;top:calc(100% + 12px);width:min(240px,85vw);background:var(--bg);border:1px solid var(--ink);border-radius:10px;padding:8px;box-shadow:0 8px 24px #0002}
+.mobile-nav nav a{display:block;padding:10px 12px;font-size:14px;font-weight:700;border-radius:5px}
+.mobile-nav nav a:hover{background:var(--mint)}
+.mobile-nav summary:focus-visible,.mobile-nav a:focus-visible,.pdf-notice a:focus-visible{outline:3px solid #52731c;outline-offset:2px}
+.hero-grid>div{min-width:0}
+@media(max-width:800px){.mobile-nav{display:block}.hero{min-height:0}.hero-grid{padding:48px 0;gap:32px}.header-inner{gap:10px}.brand{gap:8px}.brand small{font-size:8px}.mark{flex-shrink:0}}
+@media(max-width:360px){.brand small{display:none}.hero h1{font-size:clamp(32px,10vw,38px)}}
 </style>
 </head>
 <body>
@@ -214,9 +245,12 @@ section[id]{scroll-margin-top:96px}
 <a href="#principle">FEATURES</a>
 <a href="profile.html">ABOUT</a>
 </nav>
+<details class="mobile-nav"><summary>☰ メニュー</summary><nav aria-label="モバイルナビゲーション"><a href="#how-to-use">サイトの使い方</a><a href="#qualifications">資格一覧</a><a href="#pdf-materials">図解PDF教材</a><a href="#principle">サイトの特徴</a><a href="profile.html">プロフィール</a><a href="#copyright-policy">著作権・編集方針</a></nav></details>
 </div>
 </header>
 <main>
+<div class="pdf-notice"><a class="wrap" href="#pdf-materials">図解PDFまとめを公開中 <span aria-hidden="true">→</span></a></div>
+
 <section class="hero">
 <div class="wrap hero-grid">
 <div>
@@ -282,6 +316,18 @@ section[id]{scroll-margin-top:96px}
 <a class="qual" href="pollution.html">
 <div class="qno">04</div><div class="qname">公害防止管理者 <span class="chip c4">POLLUTION</span></div><div class="qtag">水質 / 大気</div><div class="arrow">↗</div>
 </a>
+</div>
+</div>
+</section>
+<section class="pdf-banner" id="pdf-materials" aria-labelledby="pdf-title">
+<div class="wrap">
+<div class="pdf-banner-head"><div class="kicker">PDF / STUDY MATERIALS</div><h2 id="pdf-title">重要テーマの図解をPDFにまとめています。</h2></div>
+<p>サイトの図解は無料で閲覧できます。まとめて保存・印刷したい方へ、noteで有料PDF教材を公開しています。</p>
+<div class="pdf-links">
+<a class="pdf-link" href="https://note.com/apt_mango5105/n/n789f959edaf5" target="_blank" rel="noopener noreferrer"><small>危険物乙4 / 図解21枚</small><strong>法令</strong><span>noteで教材を見る ↗</span></a>
+<a class="pdf-link" href="https://note.com/apt_mango5105/n/n396f70c458ee" target="_blank" rel="noopener noreferrer"><small>危険物乙4 / 図解23枚</small><strong>物理・化学</strong><span>noteで教材を見る ↗</span></a>
+<a class="pdf-link" href="https://note.com/apt_mango5105/n/ndbb5a03cb9da" target="_blank" rel="noopener noreferrer"><small>危険物乙4 / 図解21枚</small><strong>性質・火災予防・消火</strong><span>noteで教材を見る ↗</span></a>
+<a class="pdf-link" href="https://note.com/apt_mango5105/n/n605640bc4ce2" target="_blank" rel="noopener noreferrer"><small>公害防止管理者 / 図解27枚</small><strong>公害総論</strong><span>noteで教材を見る ↗</span></a>
 </div>
 </div>
 </section>
@@ -351,5 +397,6 @@ section[id]{scroll-margin-top:96px}
 </div>
 </footer>
 
+<script>document.querySelectorAll(".mobile-nav a").forEach(a=>a.addEventListener("click",()=>a.closest("details").removeAttribute("open")));</script>
 </body>
 </html>
